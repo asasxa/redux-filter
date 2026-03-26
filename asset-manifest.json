@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/redux-filter/static/css/main.fdc35cbc.chunk.css",
+    "main.js": "/redux-filter/static/js/main.04d2bc5c.chunk.js",
+    "main.js.map": "/redux-filter/static/js/main.04d2bc5c.chunk.js.map",
+    "runtime-main.js": "/redux-filter/static/js/runtime-main.eae8357b.js",
+    "runtime-main.js.map": "/redux-filter/static/js/runtime-main.eae8357b.js.map",
+    "static/js/2.f1901536.chunk.js": "/redux-filter/static/js/2.f1901536.chunk.js",
+    "static/js/2.f1901536.chunk.js.map": "/redux-filter/static/js/2.f1901536.chunk.js.map",
+    "index.html": "/redux-filter/index.html",
+    "static/css/main.fdc35cbc.chunk.css.map": "/redux-filter/static/css/main.fdc35cbc.chunk.css.map",
+    "static/js/2.f1901536.chunk.js.LICENSE.txt": "/redux-filter/static/js/2.f1901536.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.eae8357b.js",
+    "static/js/2.f1901536.chunk.js",
+    "static/css/main.fdc35cbc.chunk.css",
+    "static/js/main.04d2bc5c.chunk.js"
+  ]
+}
